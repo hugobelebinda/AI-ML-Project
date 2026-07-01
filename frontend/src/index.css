@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #0f171e;
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border border-border bg-card p-5 md:p-6;
+  }
+
+  .section-label-green {
+    @apply text-xs font-semibold uppercase tracking-widest text-accent-green;
+  }
+
+  .section-label-blue {
+    @apply text-xs font-semibold uppercase tracking-widest text-accent-blue;
+  }
+
+  .skeleton {
+    @apply animate-pulse rounded bg-border/60;
+  }
+}
